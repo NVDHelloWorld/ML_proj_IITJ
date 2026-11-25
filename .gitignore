@@ -1,0 +1,61 @@
+# Git Ignore Configuration for RadioML Project
+
+# Python runtime artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+venv313/
+ENV/
+env.bak/
+venv.bak/
+
+# RadioML Dataset (214.86 MB)
+# DO NOT COMMIT THE DATASET (per project instructions)
+RML2016.10a_dict_optimized.pkl
+RML2016.10a_dict.pkl
+RML2016.10a.tar.bz2
+*.tar.bz2
+data/*.pkl
+data/*.tar.bz2
+
+# Root duplicate files (clean structure uses checkpoints/, sample_signals/, results/)
+/ordinary_cnn.pth
+/snr_aware_cnn.pth
+/svm_baseline.pkl
+/test_signal*.npy
+/test_signal*.json
+/confusion_matrices.png
+/snr_accuracy_comparison.png
+RadioML_Project_Results/
+/check_models.py
+/evaluate_models.py
+/extract_sample.py
+/extract_8db_sample.py
+
+# Preserve curated checkpoints explicitly
+!checkpoints/
+!checkpoints/*.pth
+!checkpoints/*.pkl
+!sample_signals/*.npy
+!sample_signals/*.json
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# IDE and OS files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Output / temp logs
+*.log
+*.tmp

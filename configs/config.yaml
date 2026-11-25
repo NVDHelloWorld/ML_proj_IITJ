@@ -1,0 +1,54 @@
+# Configuration for RadioML Modulation Classification Pipeline
+
+project:
+  name: "SNR-Aware Modulation Classification"
+  dataset_name: "RadioML 2016.10A"
+  random_seed: 42
+  device: "auto"  # "cpu", "cuda", or "auto"
+
+dataset:
+  path: "RML2016.10a_dict_optimized.pkl"
+  fallback_path: "data/RML2016.10a_dict_optimized.pkl"
+  num_classes: 11
+  signal_shape: [2, 128]
+  total_samples: 220000
+  snr_levels: [-20, -18, -16, -14, -12, -10, -8, -6, -4, -2, 0, 2, 4, 6, 8, 10, 12, 14, 16, 18]
+  classes:
+    - "8PSK"
+    - "AM-DSB"
+    - "AM-SSB"
+    - "BPSK"
+    - "CPFSK"
+    - "GFSK"
+    - "PAM4"
+    - "QAM16"
+    - "QAM64"
+    - "QPSK"
+    - "WBFM"
+  split:
+    train_ratio: 0.70      # 154,000 samples
+    val_ratio: 0.15        # 33,000 samples
+    test_ratio: 0.15       # 33,000 samples
+    stratification: "joint_class_snr"
+
+training:
+  batch_size: 256
+  epochs: 50
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  patience: 10
+  snr_weighting_alpha: 1.0
+  min_snr: -20.0
+  max_snr: 18.0
+
+svm:
+  max_samples: 154000
+  kernel: "rbf"
+  C: 10.0
+  gamma: "scale"
+
+paths:
+  checkpoints_dir: "checkpoints"
+  results_dir: "results"
+  sample_signals_dir: "sample_signals"
+  notebooks_dir: "notebooks"
