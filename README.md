@@ -84,8 +84,8 @@ Evaluated across **33,000 unseen test signal bursts** (1,650 samples per SNR lev
 
 ### 1. Clone Repository
 ```bash
-git clone https://github.com/username/RadioML_SNR_Aware_Modulation_Classification.git
-cd RadioML_SNR_Aware_Modulation_Classification
+git clone https://github.com/NVDHelloWorld/ML_proj_IITJ.git
+cd ML_proj_IITJ
 ```
 
 ### 2. Install Dependencies

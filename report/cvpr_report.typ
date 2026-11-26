@@ -456,8 +456,8 @@ The repository is systematically organized into modular directories:
 == 8.5 Instructions to Reproduce Codebase and Evaluation
 1. *Clone the Repository:*
    ```bash
-   git clone https://github.com/username/RadioML_SNR_Aware_Modulation_Classification.git
-   cd RadioML_SNR_Aware_Modulation_Classification
+   git clone https://github.com/NVDHelloWorld/ML_proj_IITJ.git
+   cd ML_proj_IITJ
    ```
 2. *Environment Setup:*
    ```bash
