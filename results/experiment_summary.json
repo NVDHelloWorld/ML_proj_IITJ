@@ -1,0 +1,75 @@
+{
+    "project": "SNR-Aware Modulation Classification Using Deep Learning",
+    "dataset": "RadioML 2016.10A",
+    "total_samples": 220000,
+    "num_classes": 11,
+    "classes": [
+        "8PSK",
+        "AM-DSB",
+        "AM-SSB",
+        "BPSK",
+        "CPFSK",
+        "GFSK",
+        "PAM4",
+        "QAM16",
+        "QAM64",
+        "QPSK",
+        "WBFM"
+    ],
+    "snr_levels": [
+        -20,
+        -18,
+        -16,
+        -14,
+        -12,
+        -10,
+        -8,
+        -6,
+        -4,
+        -2,
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18
+    ],
+    "train_samples": 154000,
+    "validation_samples": 33000,
+    "test_samples": 33000,
+    "random_seed": 42,
+    "snr_weighting_alpha": 1.0,
+    "models": [
+        {
+            "Model": "SVM",
+            "Accuracy": 0.48009090909090907,
+            "Macro Precision": 0.4948443693793267,
+            "Macro Recall": 0.4800909090909091,
+            "Macro F1": 0.4823341008280551
+        },
+        {
+            "Model": "Ordinary CNN",
+            "Accuracy": 0.5615757575757576,
+            "Macro Precision": 0.667009116433486,
+            "Macro Recall": 0.5615757575757576,
+            "Macro F1": 0.5781987965101828
+        },
+        {
+            "Model": "SNR-Aware CNN",
+            "Accuracy": 0.5761515151515152,
+            "Macro Precision": 0.6862985131951689,
+            "Macro Recall": 0.5761515151515151,
+            "Macro F1": 0.5907168928625531
+        }
+    ],
+    "low_snr_improvement_percentage_points": 0.562770562770562,
+    "training_times_minutes": {
+        "ordinary_cnn": 37.609864894549055,
+        "snr_aware_cnn": 124.53399566014608,
+        "svm": 0.6336705088615417
+    }
+}
