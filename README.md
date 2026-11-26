@@ -141,3 +141,12 @@ Open your browser at `http://localhost:8501`.
 
 Checkpoints are tracked inside `checkpoints/` (~11.14 MB total). They are also mirrored on Hugging Face:
 * **Hugging Face Model Hub**: [https://huggingface.co/RadioML/snr-aware-amc-checkpoints](https://huggingface.co/RadioML/snr-aware-amc-checkpoints)
+
+---
+
+## Authors & Project Contributors
+
+* **Navdeep Doriya** (Roll No: M26MER005) -- Indian Institute of Technology Jodhpur
+* **Naikodi Mahesh** (Roll No: M26ECC005) -- Indian Institute of Technology Jodhpur
+* **Sanika Bamane** (Roll No: M26MER009) -- Indian Institute of Technology Jodhpur
+
